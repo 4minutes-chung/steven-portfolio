@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Macro Variable Selection | Steven Chung</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">Steven Chung</a>
+    </div>
+  </header>
+
+  <main class="case-wrap shell">
+    <a class="back-link" href="../index.html#active">← Active projects</a>
+
+    <article class="case-hero">
+      <img src="../assets/macro-risk.svg" alt="Macro variable selection">
+      <div class="case-header">
+        <p class="eyebrow">Active project · Macro-econometrics · Data screening</p>
+        <h1>Macro Variable Selection Engine</h1>
+        <p class="lede">
+          Target-agnostic stationarity and collinearity screening framework for macro prediction modeling.
+          Built and shared with the macro-risk team as the front-end variable-screening step before PD model estimation.
+        </p>
+        <div class="meta">
+          <span>Multi-source macro ingestion</span>
+          <span>Dual ADF + KPSS</span>
+          <span>VIF / correlation filters</span>
+        </div>
+      </div>
+    </article>
+
+    <div class="case-grid">
+      <div class="case-copy">
+
+        <section class="panel">
+          <h3>What it does</h3>
+          <ul>
+            <li>Ingests macro series from multiple sources (FRED, BoC, World Bank).</li>
+            <li>Dual ADF + KPSS stationarity testing; Zivot-Andrews break detection for recovery.</li>
+            <li>Block-structure economic categorization of candidates.</li>
+            <li>VIF and pairwise correlation filters to remove multicollinear candidates.</li>
+            <li>Expected-sign discipline: flags candidates that violate directional priors.</li>
+            <li>Exports eligible candidate combinations for downstream model ingestion.</li>
+          </ul>
+        </section>
+
+        <section class="panel">
+          <h3>Claim boundary</h3>
+          <p>
+            Steven built and shared this framework (GitHub: <code>4minutes-chung/macro-variable-selection-engine</code>,
+            shared 2026-03-16). The downstream PD notebook by teammate appears to reimplement a
+            simplified version of the same selection logic. Steven's ownership is the screening framework;
+            direct coding of the final PD notebook is the teammate's.
+          </p>
+        </section>
+
+      </div>
+
+      <aside class="case-side">
+
+        <section class="panel">
+          <h3>Technical stack</h3>
+          <ul>
+            <li>Python, pandas, statsmodels</li>
+            <li>ADF + KPSS + Zivot-Andrews (unit root)</li>
+            <li>VIF screening (statsmodels)</li>
+            <li>Git-tracked; GitHub remote verified</li>
+            <li>10 unit tests passing</li>
+          </ul>
+        </section>
+
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gold Conditional Tail Risk | Steven Chung</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">Steven Chung</a>
+      <nav class="nav"><a href="../index.html#active">Projects</a></nav>
+    </div>
+  </header>
+
+  <main class="case-wrap shell">
+    <a class="back-link" href="../index.html#active">Back to projects</a>
+    <article class="case-hero">
+      <img src="../assets/gold-evt.svg" alt="Gold EVT risk visual">
+      <div class="case-header">
+        <p class="eyebrow">Market risk | 99% VaR | EVT</p>
+        <h1>Gold Conditional Tail Risk</h1>
+        <p class="lede">
+          A conditional tail-risk engine for gold futures using GJR-GARCH filtering plus
+          generalized Pareto tails and formal VaR backtesting.
+        </p>
+        <div class="meta">
+          <span>Gold futures GC=F</span>
+          <span>2015 to 2025</span>
+          <span>N = 1853 days</span>
+        </div>
+      </div>
+    </article>
+
+    <div class="case-grid">
+      <div class="case-copy">
+        <section class="panel">
+          <h3>Risk question</h3>
+          <p>
+            How large can a bad gold-return day be after accounting for today's volatility state,
+            and does a conditional EVT model backtest better than simpler VaR baselines?
+          </p>
+        </section>
+        <section class="panel">
+          <h3>What I built</h3>
+          <ul>
+            <li>GJR-GARCH(1,1) volatility filter with skewed-t innovations.</li>
+            <li>POT-GPD tail model for extreme standardized losses.</li>
+            <li>99% VaR backtest against Historical VaR and GARCH-Normal challengers.</li>
+            <li>Backtest framework using UC, IND, and CC exception tests.</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h3>Claim boundary</h3>
+          <p>
+            This is a market-risk portfolio engine using free Yahoo Finance data. It is not a
+            production trading or regulatory platform. Phase B unit tests are the next hardening step.
+          </p>
+        </section>
+      </div>
+      <aside class="case-side">
+        <section class="panel">
+          <h3>Backtest result as-of 2026-05-11</h3>
+          <ul>
+            <li><strong>Historical VaR:</strong> 38 exceptions, UC p = 0.0001.</li>
+            <li><strong>GARCH-Normal:</strong> 38 exceptions, UC p = 0.0001.</li>
+            <li><strong>GARCH-EVT:</strong> 23 exceptions, UC p = 0.3145.</li>
+            <li><strong>GARCH-EVT:</strong> IND p = 0.2893, CC p = 0.3439.</li>
+          </ul>
+        </section>
+        <section class=”panel”>
+          <h3>Status</h3>
+          <p>Phase B pytest test suite passing (7 tests, 2026-06-10). Next step: refresh with current-date data and push to GitHub.</p>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

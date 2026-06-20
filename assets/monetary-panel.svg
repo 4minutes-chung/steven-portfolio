@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Money growth vs inflation scatter plot">
+  <rect width="1200" height="675" fill="#e6f0f6"/>
+  <rect x="80" y="70" width="1040" height="500" rx="26" fill="#fffdf8"/>
+  <line x1="150" y1="500" x2="1060" y2="500" stroke="#d9cdbb" stroke-width="2.5"/>
+  <line x1="150" y1="500" x2="150" y2="120" stroke="#d9cdbb" stroke-width="2.5"/>
+  <!-- Full sample slope 0.952: y2 = 500 - 0.952*380 = 138 -->
+  <line x1="150" y1="500" x2="1060" y2="138" stroke="#173b57" stroke-width="5" stroke-dasharray="14,6"/>
+  <!-- Clean slope 0.524: y2 = 500 - 0.524*380 = 301 -->
+  <line x1="150" y1="500" x2="1060" y2="301" stroke="#a85d2b" stroke-width="5"/>
+  <!-- Scatter dots: clean/normal cluster -->
+  <circle cx="212" cy="487" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="245" cy="475" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="278" cy="463" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="310" cy="451" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="340" cy="443" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="368" cy="447" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="398" cy="432" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="428" cy="420" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="460" cy="408" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="492" cy="396" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="524" cy="385" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="556" cy="374" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="588" cy="362" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="620" cy="351" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="650" cy="340" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="682" cy="330" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="714" cy="320" r="7" fill="#657079" opacity="0.65"/>
+  <circle cx="744" cy="314" r="7" fill="#657079" opacity="0.65"/>
+  <!-- Hyperinflation outliers -->
+  <circle cx="820" cy="248" r="9" fill="#d24b36" opacity="0.82"/>
+  <circle cx="892" cy="210" r="9" fill="#d24b36" opacity="0.82"/>
+  <circle cx="958" cy="178" r="9" fill="#d24b36" opacity="0.82"/>
+  <circle cx="1020" cy="152" r="9" fill="#d24b36" opacity="0.82"/>
+  <!-- Legend -->
+  <line x1="700" y1="148" x2="755" y2="148" stroke="#173b57" stroke-width="4" stroke-dasharray="14,6"/>
+  <text x="763" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#173b57">Full sample: β = 0.952</text>
+  <line x1="700" y1="180" x2="755" y2="180" stroke="#a85d2b" stroke-width="4"/>
+  <text x="763" y="188" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#a85d2b">Ex-hyperinflation: β = 0.524</text>
+  <circle cx="726" cy="210" r="7" fill="#d24b36"/>
+  <text x="738" y="218" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#d24b36">Hyperinflation outliers</text>
+  <text x="92" y="622" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#173b57" font-weight="700">Monetary Panel · 160 Countries</text>
+  <text x="92" y="653" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#657079">Money growth vs inflation, long-run cross-section (1991–2024)</text>
+</svg>

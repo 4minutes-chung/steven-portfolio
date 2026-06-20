@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hong Kong Shock Transmission | Steven Chung</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">Steven Chung</a>
+      <nav class="nav"><a href="../index.html#active">Projects</a></nav>
+    </div>
+  </header>
+
+  <main class="case-wrap shell">
+    <a class="back-link" href="../index.html#active">Back to projects</a>
+    <article class="case-hero">
+      <img src="../assets/hong-kong-var.svg" alt="Hong Kong VAR visual">
+      <div class="case-header">
+        <p class="eyebrow">Macro-econometrics | Hong Kong | policy transmission</p>
+        <h1>Hong Kong Shock Transmission</h1>
+        <p class="lede">
+          A quarterly macro-econometric build studying how US monetary policy shocks and
+          China growth shocks transmit into Hong Kong under the currency-board regime.
+        </p>
+        <div class="meta">
+          <span>113 quarters</span>
+          <span>1998Q1 to 2026Q1</span>
+          <span>7-variable baseline</span>
+        </div>
+      </div>
+    </article>
+
+    <div class="case-grid">
+      <div class="case-copy">
+        <section class="panel">
+          <h3>Research question</h3>
+          <p>
+            How do external shocks from US policy and China growth move Hong Kong output,
+            inflation, unemployment, HIBOR, exports, and property channels?
+          </p>
+        </section>
+        <section class="panel">
+          <h3>What I built</h3>
+          <ul>
+            <li>Full VAR/BVAR/VECM workflow and acquisition scripts.</li>
+            <li>Baseline macro panel with US FFR, China GDP, HK exports, GDP growth, CPI, unemployment, and HIBOR.</li>
+            <li>Notebook-centric BVAR build with refreshed handoff and paper-writing structure.</li>
+            <li>Delta fix across Minnesota BVAR calls; OOS RMSE wins now 18/18 after correction.</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h3>Claim boundary</h3>
+          <p>
+            This is reduced-form macro-econometric shock-transmission analysis, not causal proof
+            of every channel. The current notebook build still needs a restored lint gate.
+          </p>
+        </section>
+      </div>
+      <aside class="case-side">
+        <section class=”panel”>
+          <h3>Key results</h3>
+          <ul>
+            <li><strong>Panel:</strong> 113 quarters, 1998Q1 to 2026Q1.</li>
+            <li><strong>Model family:</strong> VAR, BVAR, VECM workflow.</li>
+            <li><strong>OOS competition:</strong> BVAR wins RMSE 18/18 versus VARX(1).</li>
+            <li><strong>Phase 10B LP-IRF:</strong> Three transmission channels strong; exports→GDP borderline.</li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

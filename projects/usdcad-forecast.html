@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>USD/CAD Macro Forecast | Steven Chung</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">Steven Chung</a>
+    </div>
+  </header>
+
+  <main class="case-wrap shell">
+    <a class="back-link" href="../index.html#active">← Active projects</a>
+
+    <article class="case-hero">
+      <img src="../assets/canada-forecast.svg" alt="USD/CAD forecast study">
+      <div class="case-header">
+        <p class="eyebrow">Active project · Stages 1–4 built · Macro-financial forecasting</p>
+        <h1>USD/CAD Macro-Financial Forecast</h1>
+        <p class="lede">
+          Stage-gated study of oil prices, Canada-US rate differentials, and risk sentiment as
+          drivers of USD/CAD. Disciplined benchmarks and XGBoost depth.
+          Not a trading model. Honest null result documented.
+        </p>
+        <div class="meta">
+          <span>FRED + BoC Valet API</span>
+          <span>Weekly, 2005–2026</span>
+          <span>Stages 1–4 built (2026-05-30)</span>
+        </div>
+      </div>
+    </article>
+
+    <div class="case-grid">
+      <div class="case-copy">
+
+        <section class="panel">
+          <h3>Stage structure</h3>
+          <ul>
+            <li><strong>Stage 1:</strong> Descriptive — oil, rate spread, risk sentiment vs USD/CAD.</li>
+            <li><strong>Stage 2:</strong> Benchmark forecasting — RandomWalk, AR(1), Ridge.</li>
+            <li><strong>Stage 3:</strong> XGBoost depth with SHAP, permutation importance, regime analysis.</li>
+            <li><strong>Stage 4 (optional):</strong> Local projections / IRF.</li>
+          </ul>
+        </section>
+
+        <section class="panel">
+          <h3>Result (as-of 2026-05-30)</h3>
+          <p>
+            Tuned XGBoost posts OOS R² = 0.00031 — essentially zero predictive edge over the
+            random walk. Feature importance near zero. The model is effectively intercept-only.
+            This is framed as a credible null, not a forced win.
+          </p>
+          <p>
+            Macro-financial relationships are visible in the descriptive stage; one-week-ahead
+            predictive edge is economically negligible.
+          </p>
+        </section>
+
+        <section class="panel">
+          <h3>Claim boundary</h3>
+          <p>
+            Descriptive, not causal. Not a trading signal. The disciplined benchmark framework
+            and the documented null result are the defensible takeaway — not exchange-rate predictability.
+          </p>
+        </section>
+
+      </div>
+
+      <aside class="case-side">
+
+        <section class="panel">
+          <h3>Methods</h3>
+          <ul>
+            <li>Data: FRED + BoC Valet API (weekly, 2005–2026)</li>
+            <li>Benchmarks: RandomWalk, AR(1), Ridge</li>
+            <li>ML challenger: XGBoost (tuned)</li>
+            <li>Explainability: SHAP + permutation importance</li>
+            <li>Evaluation: OOS R², RMSE (stage-gated ship gates)</li>
+          </ul>
+        </section>
+
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

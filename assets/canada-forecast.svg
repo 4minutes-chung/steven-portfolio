@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Canada macro forecasting RMSE comparison">
+  <rect width="1200" height="675" fill="#f5eadf"/>
+  <rect x="80" y="70" width="1040" height="500" rx="26" fill="#fffdf8"/>
+  <line x1="175" y1="510" x2="1025" y2="510" stroke="#d9cdbb" stroke-width="3"/>
+  <rect x="230" y="210" width="130" height="300" rx="16" fill="#a85d2b"/>
+  <rect x="430" y="320" width="130" height="190" rx="16" fill="#245f86"/>
+  <rect x="630" y="285" width="130" height="225" rx="16" fill="#1f6b55"/>
+  <rect x="830" y="245" width="130" height="265" rx="16" fill="#657079"/>
+  <text x="295" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#173b57">Small VAR</text>
+  <text x="495" y="300" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#173b57">RF</text>
+  <text x="695" y="265" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#173b57">BART</text>
+  <text x="895" y="225" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#173b57">Large VAR</text>
+  <text x="92" y="625" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#173b57" font-weight="700">Canadian Living Standards Forecast</text>
+  <text x="92" y="655" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#657079">Random Forest beats VAR baselines on RMSE</text>
+</svg>

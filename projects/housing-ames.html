@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ames Housing | Steven Chung</title><link rel="stylesheet" href="../styles.css"></head>
+<body><header class="topbar"><div class="topbar-inner"><a class="brand" href="../index.html">Steven Chung</a></div></header>
+<main class="case-wrap shell"><a class="back-link" href="../index.html#research">← Independent research</a>
+<article class="case-hero"><img src="../assets/housing-ames.svg" alt=""><div class="case-header"><p class="eyebrow">Completed · ML benchmark</p><h1>Housing Prices (Ames Kaggle)</h1>
+<p class="lede">OLS/Ridge/Lasso/RF/GB/XGBoost comparison on log sale price with 10-fold CV.</p></div></article>
+<div class="case-grid"><div class="case-copy"><section class="panel"><h3>Best model</h3><p>XGBoost mean log-RMSE <strong>0.117548</strong> (std 0.019275).</p></section>
+<section class="panel"><h3>Limit</h3><p>Prediction benchmark — not causal housing economics.</p></section></div>
+<aside class="case-side"><section class="panel"><h3>Stack</h3><p>Python · scikit-learn · XGBoost. 10-fold CV; log-target setup. Baselines: OLS, Ridge, Lasso, ElasticNet, RF, GradientBoosting.</p></section></aside></div></main></body></html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Hong Kong macro impulse response">
+  <rect width="1200" height="675" fill="#e6f0f6"/>
+  <rect x="80" y="70" width="1040" height="500" rx="26" fill="#fffdf8"/>
+  <line x1="150" y1="330" x2="1050" y2="330" stroke="#d9cdbb" stroke-width="4"/>
+  <path d="M150 330 C240 260 325 235 410 270 C510 310 600 345 690 365 C820 390 930 372 1050 350" fill="none" stroke="#245f86" stroke-width="9"/>
+  <path d="M150 330 C250 370 340 410 430 390 C550 360 660 315 760 290 C880 260 960 285 1050 315" fill="none" stroke="#a85d2b" stroke-width="8"/>
+  <path d="M150 330 C250 315 370 320 500 340 C650 365 800 355 1050 332" fill="none" stroke="#1f6b55" stroke-width="8"/>
+  <text x="92" y="625" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#173b57" font-weight="700">Hong Kong Shock Transmission</text>
+  <text x="92" y="655" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#657079">VAR/BVAR macro responses under a currency board</text>
+</svg>

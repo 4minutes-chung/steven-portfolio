@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Canada-US bilateral trade and AI competitiveness">
+  <rect width="1200" height="675" fill="#f0ecf5"/>
+  <rect x="80" y="70" width="1040" height="500" rx="26" fill="#fffdf8"/>
+  <!-- Axes -->
+  <line x1="150" y1="490" x2="1060" y2="490" stroke="#d9cdbb" stroke-width="2.5"/>
+  <line x1="150" y1="490" x2="150" y2="120" stroke="#d9cdbb" stroke-width="2.5"/>
+  <!-- Tariff shock marker at x=800 (approx 2018) -->
+  <line x1="800" y1="120" x2="800" y2="490" stroke="#aaa" stroke-width="2.5" stroke-dasharray="10,6"/>
+  <text x="808" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#888">Tariff shock</text>
+  <!-- Bilateral trade volume: rises 1985→2017, then shock and partial recovery -->
+  <path d="M150 450 C220 440 320 410 420 380 C520 348 620 318 720 295 C780 280 800 275 820 290 C870 318 920 338 980 325 C1020 315 1040 310 1060 305" fill="none" stroke="#245f86" stroke-width="7"/>
+  <!-- AI index gap: shows divergence (Canada below, US above) starting ~2015 -->
+  <path d="M150 465 C250 460 400 450 560 435 C680 422 780 415 820 420 C870 425 920 435 980 450 C1020 460 1050 468 1060 472" fill="none" stroke="#a85d2b" stroke-width="6" stroke-dasharray="12,5"/>
+  <!-- Legend -->
+  <line x1="165" y1="148" x2="225" y2="148" stroke="#245f86" stroke-width="6"/>
+  <text x="233" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#245f86">Bilateral trade (FRED)</text>
+  <line x1="165" y1="180" x2="225" y2="180" stroke="#a85d2b" stroke-width="5" stroke-dasharray="12,5"/>
+  <text x="233" y="188" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#a85d2b">AI competitiveness gap (HAI)</text>
+  <!-- Time axis labels -->
+  <text x="150" y="508" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#aaa">1985</text>
+  <text x="605" y="508" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#aaa">2006</text>
+  <text x="1060" y="508" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#aaa">2026</text>
+  <text x="92" y="622" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#173b57" font-weight="700">Canada-US Trade &amp; AI Competitiveness</text>
+  <text x="92" y="653" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#657079">FRED bilateral trade (1985–2026) · USITC · HAI AI Index · OECD nowcasts</text>
+</svg>

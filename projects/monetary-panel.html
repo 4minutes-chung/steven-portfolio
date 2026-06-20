@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monetary Panel | Steven Chung</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">Steven Chung</a>
+    </div>
+  </header>
+
+  <main class="case-wrap shell">
+    <a class="back-link" href="../index.html#research">← Independent research</a>
+
+    <article class="case-hero">
+      <img src="../assets/monetary-panel.svg" alt="Monetary panel study">
+      <div class="case-header">
+        <p class="eyebrow">Independent research · Monetary Economics · Panel Econometrics</p>
+        <h1>Monetary Panel (Lucas line)</h1>
+        <p class="lede">
+          Cross-country panel replication and decomposition of the long-run quantity theory of money.
+          160 countries, 1991–2024. Covers long-run between-estimator results, short-run within-country
+          decomposition, and regime appendices (pre/post-2008, inflation-targeting, distributed lag, US).
+        </p>
+        <div class="meta">
+          <span>160 countries</span>
+          <span>1991–2024</span>
+          <span>WDI (World Bank)</span>
+          <span>Descriptive / non-causal</span>
+        </div>
+      </div>
+    </article>
+
+    <div class="case-grid">
+      <div class="case-copy">
+
+        <section class="panel">
+          <h3>Research question</h3>
+          <p>
+            Does the long-run proportionality of money growth and inflation documented by Lucas (1980)
+            and McCandless &amp; Weber (1995) survive in modern cross-country data through 2024?
+            And does the same relationship hold in the within-country short-run panel dimension?
+          </p>
+        </section>
+
+        <section class="panel">
+          <h3>Headline results</h3>
+          <ul>
+            <li><strong>Long-run money–inflation slope (full sample):</strong> 0.952. Consistent with Lucas (1980) and the canonical quantity theory.</li>
+            <li><strong>Long-run slope, clean sample (ex-hyperinflation):</strong> 0.524. Countries with modern low-to-moderate inflation regimes show a weaker but still positive long-run relationship, consistent with De Grauwe &amp; Polan (2005).</li>
+            <li><strong>Short-run within-country slope (full sample):</strong> 0.855.</li>
+            <li><strong>Short-run within-country slope (clean sample):</strong> 0.096. Within-country annual short-run link is much weaker in modern inflation regimes.</li>
+            <li><strong>Long-run money–real GDP slope:</strong> ~0.016 (near zero). Consistent with long-run money neutrality.</li>
+          </ul>
+        </section>
+
+        <section class="panel">
+          <h3>Regime appendices</h3>
+          <p>
+            Additional analysis covers: pre/post-2008 sub-period split, inflation-targeting country
+            probe, distributed lag specifications, and a US-focused appendix.
+          </p>
+        </section>
+
+        <section class="panel">
+          <h3>Claim boundary</h3>
+          <p>
+            Fully descriptive and correlational throughout. No causal identification — money growth
+            and inflation are jointly determined. Results are updated reduced-form stylized facts,
+            not structural causal estimates. The clean-sample selection criterion (ex-hyperinflation)
+            is researcher-defined; robustness checks vary the threshold.
+          </p>
+        </section>
+
+      </div>
+
+      <aside class="case-side">
+
+        <section class="panel">
+          <h3>Methods</h3>
+          <ul>
+            <li><strong>Data:</strong> World Development Indicators (World Bank), 1991–2024</li>
+            <li><strong>N:</strong> 160 countries × up to 34 annual observations</li>
+            <li><strong>Long-run estimator:</strong> Between-effects (country-level averages)</li>
+            <li><strong>Short-run estimator:</strong> Within-country (two-way FE)</li>
+            <li><strong>SEs:</strong> Driscoll-Kraay (cross-sectional dependence robust)</li>
+            <li><strong>Unit root tests:</strong> IPS panel unit root tests</li>
+          </ul>
+        </section>
+
+        <section class="panel">
+          <h3>Related literature</h3>
+          <ul>
+            <li>Lucas, R. E. (1980). Two illustrations of the quantity theory of money. <em>American Economic Review, 70</em>(5), 1005–1014.</li>
+            <li>McCandless, G. T., &amp; Weber, W. E. (1995). Some monetary facts. <em>Federal Reserve Bank of Minneapolis Quarterly Review, 19</em>(3), 2–11.</li>
+            <li>De Grauwe, P., &amp; Polan, M. (2005). Is inflation always and everywhere a monetary phenomenon? <em>Scandinavian Journal of Economics, 107</em>(2), 239–259.</li>
+          </ul>
+        </section>
+
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

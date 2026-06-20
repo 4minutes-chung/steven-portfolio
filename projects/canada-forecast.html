@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canadian Living Standards Forecast | Steven Chung</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">Steven Chung</a>
+      <nav class="nav"><a href="../index.html#courses">Projects</a></nav>
+    </div>
+  </header>
+
+  <main class="case-wrap shell">
+    <a class="back-link" href="../index.html#courses">← Course projects</a>
+    <article class="case-hero">
+      <img src="../assets/canada-forecast.svg" alt="Canada forecasting visual">
+      <div class="case-header">
+        <p class="eyebrow">Academic flagship | macro ML | forecasting</p>
+        <h1>Forecasting the Living Standard in Canada</h1>
+        <p class="lede">
+          A defendable macro forecasting benchmark for Canada, testing whether machine learning
+          materially improves prediction quality against VAR baselines.
+        </p>
+        <div class="meta">
+          <span>LCDMA monthly panel</span>
+          <span>1981M01 to 2025M08</span>
+          <span>K=10 expanding window</span>
+        </div>
+      </div>
+    </article>
+
+    <div class="case-grid">
+      <div class="case-copy">
+        <section class="panel">
+          <h3>Forecasting question</h3>
+          <p>
+            Do richer predictors and nonlinear models improve forecasts of Canadian GDP-per-worker,
+            CPI inflation, and housing-growth target proxies compared with small and large VARs?
+          </p>
+        </section>
+        <section class="panel">
+          <h3>What I built</h3>
+          <ul>
+            <li>Small VAR with 3 variables and large VAR with 17 variables.</li>
+            <li>Random Forest and BART nonlinear challengers.</li>
+            <li>Expanding-window cross-validation at h=1 to 3 and h=1 to 12 horizons.</li>
+            <li>RMSE-based model comparison with explicit benchmark discipline.</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h3>Claim boundary</h3>
+          <p>
+            This is predictive macro forecasting evidence, not causal analysis. The safe claim is
+            that Random Forest is the top model in the documented out-of-sample comparison.
+          </p>
+        </section>
+      </div>
+      <aside class="case-side">
+        <section class="panel">
+          <h3>Main result</h3>
+          <ul>
+            <li><strong>Small VAR h=1 to 3 RMSE:</strong> 0.003892.</li>
+            <li><strong>Random Forest h=1 to 3 RMSE:</strong> 0.002372.</li>
+            <li><strong>BART h=1 to 3 RMSE:</strong> 0.002660.</li>
+            <li><strong>Conclusion:</strong> Random Forest is the outright best model at both horizons.</li>
+          </ul>
+        </section>
+        <section class=”panel”>
+          <h3>Claim boundary</h3>
+          <p>Predictive macro forecasting evidence, not causal analysis. Safe claim: Random Forest is the top model in the documented out-of-sample comparison using K=10 expanding-window CV.</p>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

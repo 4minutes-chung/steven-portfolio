@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Bread cartel DiD screen">
+  <rect width="1200" height="675" fill="#f5eadf"/>
+  <rect x="80" y="70" width="1040" height="500" rx="26" fill="#fffdf8"/>
+  <line x1="150" y1="500" x2="1060" y2="500" stroke="#d9cdbb" stroke-width="2.5"/>
+  <line x1="150" y1="500" x2="150" y2="120" stroke="#d9cdbb" stroke-width="2.5"/>
+  <!-- Treatment vertical line (cartel active) -->
+  <line x1="570" y1="120" x2="570" y2="500" stroke="#aaa" stroke-width="2.5" stroke-dasharray="10,6"/>
+  <text x="578" y="144" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#888">Cartel active</text>
+  <!-- Dairy control: stays flat (blue) -->
+  <path d="M150 365 C300 360 440 356 570 354 C720 350 900 347 1060 345" fill="none" stroke="#245f86" stroke-width="7"/>
+  <!-- Bread treated: flat then diverges up after treatment -->
+  <path d="M150 372 C300 367 440 363 570 360 C660 365 740 325 830 280 C920 242 1000 220 1060 208" fill="none" stroke="#a85d2b" stroke-width="7"/>
+  <!-- DiD gap annotation at right -->
+  <line x1="1048" y1="212" x2="1048" y2="345" stroke="#d24b36" stroke-width="2.5" stroke-dasharray="5,4"/>
+  <path d="M1040 218 L1048 208 L1056 218" fill="#d24b36"/>
+  <path d="M1040 339 L1048 349 L1056 339" fill="#d24b36"/>
+  <text x="888" y="292" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#d24b36" font-weight="700">+7.3%</text>
+  <text x="888" y="318" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#d24b36">p≈0.001</text>
+  <!-- Legend -->
+  <line x1="165" y1="142" x2="225" y2="142" stroke="#a85d2b" stroke-width="6"/>
+  <text x="233" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#a85d2b">Bread (treated)</text>
+  <line x1="165" y1="173" x2="225" y2="173" stroke="#245f86" stroke-width="6"/>
+  <text x="233" y="181" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#245f86">Dairy (control)</text>
+  <text x="92" y="622" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#173b57" font-weight="700">IO Bread Cartel · DiD Screen</text>
+  <text x="92" y="653" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#657079">Canada CPI bread vs dairy control · WCB p=0.006, block permutation p≈0.001</text>
+</svg>

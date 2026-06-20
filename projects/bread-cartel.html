@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IO Bread Cartel | Steven Chung</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">Steven Chung</a>
+    </div>
+  </header>
+
+  <main class="case-wrap shell">
+    <a class="back-link" href="../index.html#research">← Independent research</a>
+
+    <article class="case-hero">
+      <img src="../assets/bread-cartel.svg" alt="Bread cartel DiD study">
+      <div class="case-header">
+        <p class="eyebrow">Independent research · Industrial Organization · Causal Inference</p>
+        <h1>IO Bread Cartel (DiD)</h1>
+        <p class="lede">
+          Causal screen for Canada's 2001–2015 bread price-fixing cartel using public CPI data.
+          Difference-in-differences with dairy as control group; inference via wild cluster bootstrap
+          and block permutation to handle small-cluster and serial-correlation concerns.
+        </p>
+        <div class="meta">
+          <span>Canada CPI data</span>
+          <span>2001–2015 cartel window</span>
+          <span>DiD + permutation inference</span>
+          <span>Reduced-form screen</span>
+        </div>
+      </div>
+    </article>
+
+    <div class="case-grid">
+      <div class="case-copy">
+
+        <section class="panel">
+          <h3>Research question</h3>
+          <p>
+            Canada's Competition Bureau documented a bread price-fixing cartel active roughly 2001–2015,
+            involving major grocery chains and suppliers. Does the cartel period leave a detectable signal
+            in publicly available CPI data — specifically, an anomalous divergence between bread and
+            a control category (dairy) that cannot be explained by common cost shocks?
+          </p>
+        </section>
+
+        <section class="panel">
+          <h3>Design</h3>
+          <p>
+            Difference-in-differences. Bread is the treated series; dairy is the control (similar cost
+            structure, not implicated in the cartel). The identifying assumption is that dairy and bread
+            prices would have followed parallel trends absent the cartel. Pre-trend tests are included;
+            parallel trends holds in the pre-period.
+          </p>
+          <p>
+            Small-cluster inference is handled with two separate approaches:
+          </p>
+          <ul>
+            <li><strong>Wild cluster bootstrap (WCB):</strong> Accounts for within-cluster serial correlation with few clusters. p = 0.006.</li>
+            <li><strong>Block permutation test:</strong> Reassigns treatment timing randomly across permutations to build an empirical null. p ≈ 0.001 (exact: 0.000977). This tests the null that the observed DiD estimate is no more extreme than a random timing assignment.</li>
+          </ul>
+          <p>
+            Note: A separate timing permutation test (randomizing which product is "treated") yields
+            p = 0.29–0.59 — this test is uninformative about cartel timing and is not cited as supporting evidence.
+          </p>
+        </section>
+
+        <section class="panel">
+          <h3>Results</h3>
+          <ul>
+            <li><strong>DiD point estimate:</strong> +0.0729 log points (~+7.3%) over the cartel period relative to dairy control.</li>
+            <li><strong>Wild cluster bootstrap p-value:</strong> 0.006</li>
+            <li><strong>Block permutation p-value:</strong> ≈ 0.001 (0.000977)</li>
+            <li><strong>Pre-trend test:</strong> Parallel trends in pre-period — identifying assumption not violated.</li>
+          </ul>
+        </section>
+
+        <section class="panel">
+          <h3>Limit</h3>
+          <p>
+            Reduced-form causal screen — not structural overcharge evidence and not legal proof of
+            cartel harm. The DiD estimate identifies a relative price divergence between bread and dairy;
+            it does not identify the portion of that divergence attributable to the cartel vs. other
+            differential cost shocks. The dairy control may not be a perfect counterfactual.
+          </p>
+        </section>
+
+      </div>
+
+      <aside class="case-side">
+
+        <section class="panel">
+          <h3>Methods</h3>
+          <ul>
+            <li><strong>Design:</strong> Difference-in-differences (treated: bread; control: dairy)</li>
+            <li><strong>Inference 1:</strong> Wild cluster bootstrap (WCB)</li>
+            <li><strong>Inference 2:</strong> Block permutation test (empirical null)</li>
+            <li><strong>Pre-test:</strong> Parallel pre-trends verification</li>
+            <li><strong>Data:</strong> Statistics Canada CPI microdata</li>
+            <li><strong>Cartel window:</strong> 2001–2015 (Competition Bureau documented)</li>
+          </ul>
+        </section>
+
+        <section class="panel">
+          <h3>Related literature</h3>
+          <ul>
+            <li>Cameron, A. C., Gelbach, J. B., &amp; Miller, D. L. (2008). Bootstrap-based improvements for inference with clustered errors. <em>Review of Economics and Statistics, 90</em>(3), 414–427.</li>
+            <li>Callaway, B., &amp; Sant'Anna, P. H. (2021). Difference-in-differences with multiple time periods. <em>Journal of Econometrics, 225</em>(2), 200–230.</li>
+          </ul>
+        </section>
+
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

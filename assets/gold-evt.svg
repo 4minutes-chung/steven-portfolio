@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Gold EVT VaR exceptions">
+  <rect width="1200" height="675" fill="#f5eadf"/>
+  <rect x="80" y="70" width="1040" height="500" rx="26" fill="#fffdf8"/>
+  <line x1="150" y1="500" x2="1050" y2="500" stroke="#d9cdbb" stroke-width="3"/>
+  <line x1="150" y1="500" x2="150" y2="140" stroke="#d9cdbb" stroke-width="3"/>
+  <path d="M150 270 C230 330 290 215 360 315 C430 410 510 190 580 330 C650 455 730 250 790 360 C880 520 960 290 1050 420" fill="none" stroke="#a85d2b" stroke-width="6"/>
+  <path d="M150 435 C300 430 450 420 600 405 C760 390 920 372 1050 350" fill="none" stroke="#173b57" stroke-width="9"/>
+  <circle cx="580" cy="330" r="11" fill="#d24b36"/>
+  <circle cx="790" cy="360" r="11" fill="#d24b36"/>
+  <circle cx="1050" cy="420" r="11" fill="#d24b36"/>
+  <text x="92" y="625" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#173b57" font-weight="700">Gold Conditional Tail Risk</text>
+  <text x="92" y="655" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#657079">99% VaR, GARCH filtering, EVT tails, backtests</text>
+</svg>

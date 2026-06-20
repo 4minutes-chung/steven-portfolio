@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Value at Risk tail distribution">
+  <rect width="1200" height="675" fill="#e6f0f6"/>
+  <rect x="80" y="70" width="1040" height="500" rx="26" fill="#fffdf8"/>
+  <!-- X axis -->
+  <line x1="150" y1="490" x2="1060" y2="490" stroke="#d9cdbb" stroke-width="2.5"/>
+  <!-- Bell curve path (approximate normal distribution) -->
+  <!-- Filled shaded area (left tail, red) from x=150 to VaR line at x=340 -->
+  <path d="M150 490 C180 488 220 480 260 460 C300 435 325 400 340 370 L340 490 Z" fill="#d24b36" opacity="0.3"/>
+  <!-- VaR line at x=340 -->
+  <line x1="340" y1="370" x2="340" y2="490" stroke="#d24b36" stroke-width="3" stroke-dasharray="8,5"/>
+  <!-- Full bell curve outline -->
+  <path d="M150 490 C200 486 260 462 320 400 C380 330 450 200 600 140 C720 90 800 90 870 140 C950 200 1010 340 1060 490" fill="none" stroke="#245f86" stroke-width="7"/>
+  <!-- VaR annotation -->
+  <text x="344" y="355" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#d24b36" font-weight="700">99% VaR</text>
+  <text x="344" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#d24b36">−2.6%</text>
+  <!-- CVaR annotation arrow region -->
+  <text x="155" y="400" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#d24b36" opacity="0.8">CVaR</text>
+  <text x="155" y="420" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#d24b36" opacity="0.8">−2.3%</text>
+  <!-- Distribution label -->
+  <text x="600" y="125" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#245f86">daily P&amp;L distribution</text>
+  <text x="92" y="622" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#173b57" font-weight="700">Market Risk Management (ECO1551)</text>
+  <text x="92" y="653" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#657079">VaR · Monte Carlo · IR calibration on real CAD yield curve</text>
+</svg>

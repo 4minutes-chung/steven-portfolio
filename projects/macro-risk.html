@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Macro Risk Program | Steven Chung</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">Steven Chung</a>
+      <nav class="nav"><a href="../index.html#active">Projects</a></nav>
+    </div>
+  </header>
+
+  <main class="case-wrap shell">
+    <a class="back-link" href="../index.html#active">← Active projects</a>
+
+    <article class="case-hero">
+      <img src="../assets/macro-risk.svg" alt="Macro risk scenario visual">
+      <div class="case-header">
+        <p class="eyebrow">Active project · Macro-econometrics · Credit risk</p>
+        <h1>Macro Risk Program</h1>
+        <p class="lede">
+          Quarterly macro scenario engine generating forecast paths for six US macro variables
+          across baseline, mild adverse, severe adverse, and demographic low-growth scenarios.
+          Built as the macro input layer for a mortgage credit risk project.
+        </p>
+        <div class="meta">
+          <span>6 macro variables</span>
+          <span>80-quarter paths</span>
+          <span>4 scenarios</span>
+          <span>v4 governed baseline</span>
+        </div>
+      </div>
+    </article>
+
+    <div class="case-grid">
+      <div class="case-copy">
+
+        <section class="panel">
+          <h3>What I built</h3>
+          <p>
+            The standalone macro scenario engine (<code>macro-risk-v4</code>) producing quarterly
+            forecast paths for: unemployment rate, fed funds rate, core CPI YoY, UST10 rate,
+            30-year mortgage rate, and HPI growth YoY.
+          </p>
+          <p>Forecast architecture:</p>
+          <ul>
+            <li><strong>Q1–Q12:</strong> Minnesota BVAR.</li>
+            <li><strong>Q13–Q24:</strong> OU mean-reversion bridge to long-run anchors.</li>
+            <li><strong>Q25–Q80:</strong> Hard anchors.</li>
+          </ul>
+          <p>
+            Outputs canonical PD handoff files (levels, derived transforms, metadata JSON)
+            consumed by the downstream mortgage credit risk model.
+          </p>
+        </section>
+
+        <section class="panel">
+          <h3>Validation governance (v4)</h3>
+          <ul>
+            <li>Incumbent release gate: PASS. Challenger release gate: PASS. Promotion gate: PASS.</li>
+            <li>Incumbent coverage pass-rate: 0.9444; challenger: 1.0000.</li>
+            <li>Incumbent median rRMSE h1–h2: 0.9744; h3–h4: 0.9208.</li>
+            <li>CRPS gain h5–h12 vs random walk: 15.1%.</li>
+            <li>Challenger CRPS gain h9–h12 vs incumbent: 14.1%.</li>
+          </ul>
+        </section>
+
+        <section class="panel">
+          <h3>Team project context</h3>
+          <p>
+            The downstream application is a group mortgage credit risk project with Minh Thai Duong.
+            Thai contributed the loan-level PD model, macro-variable selection, and PD projection.
+            Steven contributed the macro scenario engine and BVAR outputs used as macro inputs.
+          </p>
+        </section>
+
+      </div>
+
+      <aside class="case-side">
+
+        <section class="panel">
+          <h3>Technical stack</h3>
+          <ul>
+            <li>Python — Minnesota BVAR, OU bridge</li>
+            <li>FRED data (quarterly panel, 1976–2025)</li>
+            <li>Validation: CRPS, rRMSE, coverage gates</li>
+            <li>Contract-driven config + unit tests</li>
+            <li>Canonical PD handoff: levels + derived CSVs + metadata JSON</li>
+          </ul>
+        </section>
+
+        <section class="panel">
+          <h3>Related</h3>
+          <ul>
+            <li><a href="macro-variable-selection.html">Macro Variable Selection Engine</a> — Steven's separate variable-screening repo</li>
+            <li><a href="macro-risk-archive.html">Macro Risk v1–v3</a> — earlier prototypes</li>
+          </ul>
+        </section>
+
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

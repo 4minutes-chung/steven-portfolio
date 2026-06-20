@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Steven Chung | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">Steven Chung</a>
+      <nav class="nav">
+        <a href="#research">Research</a>
+        <a href="#active">Projects</a>
+        <a href="#courses">Courses</a>
+        <a href="mailto:hochunsteven.chung@mail.utoronto.ca">Email</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero shell">
+      <div class="hero-panel">
+        <p class="eyebrow">Steven Chung · U of T MA Economics</p>
+        <h1>Empirical macro-econometrics and applied microeconomics.</h1>
+        <p class="lede">
+          Quantity-theoretic panel evidence, causal inference, and time-series macro.
+          Seeking research analyst and pre-doctoral opportunities.
+        </p>
+        <div class="actions">
+          <a class="button" href="mailto:hochunsteven.chung@mail.utoronto.ca">Email</a>
+          <a class="button secondary" href="https://github.com/4minutes-chung" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section class="section shell" id="research">
+      <div class="section-head">
+        <p class="eyebrow">Research</p>
+        <h2>Selected projects</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <img src="assets/monetary-panel.svg" alt="Monetary panel">
+          <div class="project-body">
+            <span class="badge">Flagship</span>
+            <h3>Monetary Panel</h3>
+            <p>160-country money–inflation panel, 1991–2024. Long-run slope 0.952 (full), 0.524 ex-hyperinflation; short-run within-country link much weaker in modern regimes.</p>
+            <div class="link-row"><a href="projects/monetary-panel.html">Details</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/bread-cartel.svg" alt="Bread cartel">
+          <div class="project-body">
+            <h3>IO Bread Cartel</h3>
+            <p>DiD screen for Canada's bread cartel in public CPI. +7.3% signal vs dairy control; WCB p=0.006, block permutation p≈0.001.</p>
+            <div class="link-row"><a href="projects/bread-cartel.html">Details</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/canada-forecast.svg" alt="Canada Living Standards">
+          <div class="project-body">
+            <h3>Canada Living Standards Forecast</h3>
+            <p>RF RMSE 0.00237 (h=1–3) beats small VAR (0.00389) and large VAR; K=10 expanding-window CV on LCDMA monthly panel (1981–2025).</p>
+            <div class="link-row"><a href="projects/canada-forecast.html">Details</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/productivity.svg" alt="Productivity slowdown">
+          <div class="project-body">
+            <h3>Canada Productivity Decomposition</h3>
+            <p>Shift-share on Statistics Canada panel (1997–2023). Within-sector weakness dominates — not sector composition.</p>
+            <div class="link-row"><a href="projects/productivity.html">Details</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/canada-us-trade.svg" alt="Canada-US Trade">
+          <div class="project-body">
+            <h3>Canada-US Trade &amp; AI Competitiveness</h3>
+            <p>Policy paper on trade integration and AI competitiveness gaps. FRED bilateral trade (1985–2026), USITC data, HAI AI Index, OECD productivity nowcasts.</p>
+            <div class="link-row"><a href="projects/all-courses.html">Details</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/rmbs.svg" alt="RMBS">
+          <div class="project-body">
+            <h3>RMBS Modelling</h3>
+            <p>RMBS waterfall and delinquency triggers — Excel/Python dual engine with reconciliation scorecards.</p>
+            <div class="link-row"><a href="projects/rmbs.html">Details</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/gold-evt.svg" alt="Gold historical VaR">
+          <div class="project-body">
+            <h3>Gold Price VaR</h3>
+            <p>Historical 99% VaR −2.62%; 95% CVaR −2.27%.</p>
+            <div class="link-row"><a href="projects/gold-var-v1.html">Details</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/housing-ames.svg" alt="Housing Ames">
+          <div class="project-body">
+            <h3>Housing Prices — Ames</h3>
+            <p>XGBoost best CV log-RMSE 0.1175 vs OLS, Ridge, Lasso, RF baselines.</p>
+            <div class="link-row"><a href="projects/housing-ames.html">Details</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ACTIVE PROJECTS -->
+    <section class="section shell" id="active">
+      <div class="section-head">
+        <p class="eyebrow">Active projects</p>
+        <h2>In progress</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <img src="assets/macro-risk.svg" alt="Macro risk">
+          <div class="project-body">
+            <h3>Macro Risk Program</h3>
+            <p>Quarterly US macro scenario engine for mortgage credit risk — 6 variables, 4 scenarios, formal validation gates. Group project with Thai Duong.</p>
+            <div class="link-row"><a href="projects/macro-risk.html">Details</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/gold-evt.svg" alt="Gold EVT">
+          <div class="project-body">
+            <h3>Gold EVT / GARCH Tail Risk</h3>
+            <p>GJR-GARCH + GPD tail model. GARCH-EVT passes 99% VaR backtest where historical and GARCH-Normal fail (as-of 2026-05-11).</p>
+            <div class="link-row"><a href="projects/gold-evt.html">Details</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/hong-kong-var.svg" alt="HK VAR">
+          <div class="project-body">
+            <h3>Hong Kong Shock Transmission</h3>
+            <p>113-quarter BVAR — US policy and China growth shocks into HK macro. BVAR wins OOS RMSE 18/18 vs VARX.</p>
+            <div class="link-row"><a href="projects/hong-kong-var.html">Details</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/hsi-engine.svg" alt="HSI">
+          <div class="project-body">
+            <h3>HSI Data Engine</h3>
+            <p>Reproducible HK equity pipeline — fetch, clean, features, validation. 118 tests passing; v4 modeling sandbox active.</p>
+            <div class="link-row"><a href="projects/hsi-engine.html">Details</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/macro-risk.svg" alt="Macro variable selection">
+          <div class="project-body">
+            <h3>Macro Variable Selection</h3>
+            <p>Stationarity and collinearity screening for macro PD drivers — dual ADF/KPSS, Zivot-Andrews, VIF filters.</p>
+            <div class="link-row"><a href="projects/macro-variable-selection.html">Details</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/canada-forecast.svg" alt="USD/CAD">
+          <div class="project-body">
+            <h3>USD/CAD Macro Forecast</h3>
+            <p>Stage-gated study of oil, rate spreads, and risk sentiment vs USD/CAD. Honest null: random walk beats XGBoost OOS.</p>
+            <div class="link-row"><a href="projects/usdcad-forecast.html">Details</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- COURSE WORK -->
+    <section class="section shell" id="courses">
+      <div class="section-head">
+        <p class="eyebrow">Course work</p>
+        <h2>U of T assignments</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <img src="assets/course-risk.svg" alt="ECO1551">
+          <div class="project-body">
+            <span class="badge">Technical depth</span>
+            <h3>Market Risk Management</h3>
+            <p>Four notebooks: historical VaR, Monte Carlo (BK / GBM / OU / Growth-Normal models), IR calibration on real CAD yield curve (2000–2020), risk-measure implementation. (ECO1551)</p>
+            <div class="link-row"><a href="projects/eco1551.html">Details</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/course-risk.svg" alt="ECO461">
+          <div class="project-body">
+            <h3>Risk Management Bundle</h3>
+            <p>Hedge-ratio and duration hedging (A1); Greeks neutralization, VaR/CVaR, Monte Carlo, Merton credit metrics (A2). (ECO461)</p>
+            <div class="link-row"><a href="projects/eco461.html">Details</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/course-finance.svg" alt="ECO1500">
+          <div class="project-body">
+            <h3>Investment Bundle</h3>
+            <p>Single-name valuation (DDM/FCF/multiples) into constrained Sharpe/frontier portfolio allocation. Group project. (ECO1500)</p>
+            <div class="link-row"><a href="projects/eco1500.html">Details</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/course-finance.svg" alt="ECO359">
+          <div class="project-body">
+            <h3>CN Rail Valuation</h3>
+            <p>Pro forma, CAPM, WACC, DCF, comparables on CN Rail financials (2017–2023). (ECO359)</p>
+            <div class="link-row"><a href="projects/eco359.html">Details</a></div>
+          </div>
+        </article>
+      </div>
+      <div class="panel more-courses">
+        <h3>Also on file</h3>
+        <ul>
+          <li>ECO310 — Econometrics problem sets: OLS/IV/FE on Spanish manufacturing; nested-logit on Canadian airline panel (61,054 obs)</li>
+          <li>ECO375 — OSSLT Ontario school literacy panel (717 schools, board FE)</li>
+          <li>ECO353 — NHL sports-labor valuation (Scully/Blass MRP)</li>
+          <li>ECO313 — Landfill disposal fee policy essay</li>
+          <li>ECO451 — Human capital development accounting (presentation)</li>
+          <li>ECO419 — Kehoe &amp; Ruhl (2008) presentation</li>
+        </ul>
+        <p><a href="projects/all-courses.html">Full list →</a></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

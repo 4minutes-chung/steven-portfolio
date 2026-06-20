@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HSI Data Engine | Steven Chung</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">Steven Chung</a>
+      <nav class="nav"><a href="../index.html#active">Projects</a></nav>
+    </div>
+  </header>
+
+  <main class="case-wrap shell">
+    <a class="back-link" href="../index.html#active">Back to projects</a>
+    <article class="case-hero">
+      <img src="../assets/hsi-engine.svg" alt="HSI data engine visual">
+      <div class="case-header">
+        <p class="eyebrow">Hong Kong equities | data engineering | validation</p>
+        <h1>HSI Data Engine</h1>
+        <p class="lede">
+          A reproducible Hong Kong equity data engine that fetches, cleans, validates, and
+          prepares Hang Seng Index data for downstream modeling.
+        </p>
+        <div class="meta">
+          <span>HSI / HSCEI / custom universes</span>
+          <span>v3 complete</span>
+          <span>v4 sandbox active</span>
+        </div>
+      </div>
+    </article>
+
+    <div class="case-grid">
+      <div class="case-copy">
+        <section class="panel">
+          <h3>Data question</h3>
+          <p>
+            Can Hong Kong index equity data be turned into reliable, model-ready files with
+            automated validation, rather than one-off manual downloads?
+          </p>
+        </section>
+        <section class="panel">
+          <h3>What I built</h3>
+          <ul>
+            <li>End-to-end fetch, cleaning, feature engineering, validation, and stationarity checks.</li>
+            <li>Configurable universes: HSI, HSCEI, and custom static lists.</li>
+            <li>Model-ready returns, technical indicators, diagnostics reports, and v4 walk-forward sandbox.</li>
+            <li>Test-heavy pipeline with an independent review recording 118 passed and 14 skipped on 2026-05-12.</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h3>Claim boundary</h3>
+          <p>
+            This is a career portfolio data engine and modeling sandbox, not investment advice
+            or a live trading system. Remaining work is quality-gate hardening for the v4 sandbox.
+          </p>
+        </section>
+      </div>
+      <aside class="case-side">
+        <section class="panel">
+          <h3>What it signals</h3>
+          <ul>
+            <li>Can own fetch to transform to QA to model-ready workflow.</li>
+            <li>Can document validation outputs for reviewers.</li>
+            <li>Can separate stable engine work from active experimental sandbox work.</li>
+          </ul>
+        </section>
+        <section class=”panel”>
+          <h3>Status</h3>
+          <p>Core pipeline complete and test-heavy (118 passed, 14 skipped as-of 2026-05-12). v4 modeling sandbox active. Remaining work: quality-gate hardening.</p>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
