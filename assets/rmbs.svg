@@ -1,25 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="RMBS tranche waterfall structure">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="RMBS delinquency and trigger monitoring">
   <rect width="1200" height="675" fill="#e5f2ed"/>
   <rect x="80" y="70" width="1040" height="500" rx="26" fill="#fffdf8"/>
-  <!-- Three tranche boxes stacked vertically (cash flows from top, losses from bottom) -->
-  <!-- Senior / AAA (largest, blue) -->
-  <rect x="240" y="130" width="620" height="100" rx="14" fill="#173b57"/>
-  <text x="550" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#fffdf8" font-weight="700">Senior / AAA</text>
-  <text x="550" y="214" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#fffdf8" opacity="0.8">absorbs losses last · highest priority cash flows</text>
-  <!-- Mezzanine (medium, teal) -->
-  <rect x="240" y="260" width="620" height="90" rx="14" fill="#1f6b55"/>
-  <text x="550" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#fffdf8" font-weight="700">Mezzanine</text>
-  <text x="550" y="336" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#fffdf8" opacity="0.8">credit enhancement buffer</text>
-  <!-- Equity / Junior (smallest, orange-red) -->
-  <rect x="240" y="380" width="620" height="80" rx="14" fill="#a85d2b"/>
-  <text x="550" y="426" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#fffdf8" font-weight="700">Equity / Junior</text>
-  <text x="550" y="449" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#fffdf8" opacity="0.8">first-loss · absorbs delinquency trigger breaches</text>
-  <!-- Cash flow arrow (left side, going down from top) -->
-  <text x="170" y="183" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#245f86">Cash</text>
-  <text x="170" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#245f86">flows ↓</text>
-  <!-- Loss arrow (right side, going up from bottom) -->
-  <text x="930" y="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#a85d2b">Losses ↑</text>
-  <text x="930" y="418" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#a85d2b">absorb</text>
-  <text x="92" y="622" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#173b57" font-weight="700">RMBS Waterfall Structure</text>
-  <text x="92" y="653" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#657079">Tranche priority, delinquency triggers, Excel/Python dual engine</text>
+  <line x1="150" y1="490" x2="1060" y2="490" stroke="#d9cdbb" stroke-width="2.5"/>
+  <line x1="150" y1="490" x2="150" y2="120" stroke="#d9cdbb" stroke-width="2.5"/>
+  <!-- Gridlines -->
+  <line x1="150" y1="370" x2="1060" y2="370" stroke="#ddeee8" stroke-width="1.2"/>
+  <line x1="150" y1="250" x2="1060" y2="250" stroke="#ddeee8" stroke-width="1.2"/>
+  <line x1="150" y1="130" x2="1060" y2="130" stroke="#ddeee8" stroke-width="1.2"/>
+  <!-- Delinquency trigger threshold (red dashed horizontal) -->
+  <line x1="150" y1="295" x2="1060" y2="295" stroke="#d24b36" stroke-width="3" stroke-dasharray="12,6"/>
+  <text x="1065" y="300" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#d24b36">Trigger</text>
+  <!-- Senior tranche balance: declining as pool pays down (blue) -->
+  <path d="M150 165 C280 192 440 235 580 275 C720 315 880 360 1060 400" fill="none" stroke="#173b57" stroke-width="7"/>
+  <!-- Delinquency rate: rising over time (orange), approaching and breaching trigger -->
+  <path d="M150 448 C250 440 370 422 490 400 C600 378 700 340 790 308 C850 288 920 272 1000 260 C1030 254 1050 250 1060 246" fill="none" stroke="#a85d2b" stroke-width="7"/>
+  <!-- Breach region highlight after x≈940 -->
+  <rect x="940" y="130" width="120" height="365" rx="0" fill="#d24b36" opacity="0.06"/>
+  <text x="960" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#d24b36" opacity="0.8">breach</text>
+  <!-- Legend -->
+  <line x1="165" y1="148" x2="225" y2="148" stroke="#173b57" stroke-width="6"/>
+  <text x="233" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#173b57">Senior balance</text>
+  <line x1="165" y1="178" x2="225" y2="178" stroke="#a85d2b" stroke-width="6"/>
+  <text x="233" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#a85d2b">Delinquency rate</text>
+  <text x="92" y="622" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#173b57" font-weight="700">RMBS Waterfall Modelling</text>
+  <text x="92" y="653" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#657079">Delinquency trigger monitoring · Excel/Python dual engine · reconciliation scorecard</text>
 </svg>

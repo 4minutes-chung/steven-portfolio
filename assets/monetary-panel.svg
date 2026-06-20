@@ -3,41 +3,47 @@
   <rect x="80" y="70" width="1040" height="500" rx="26" fill="#fffdf8"/>
   <line x1="150" y1="500" x2="1060" y2="500" stroke="#d9cdbb" stroke-width="2.5"/>
   <line x1="150" y1="500" x2="150" y2="120" stroke="#d9cdbb" stroke-width="2.5"/>
-  <!-- Full sample slope 0.952: y2 = 500 - 0.952*380 = 138 -->
+  <!-- Gridlines -->
+  <line x1="150" y1="405" x2="1060" y2="405" stroke="#e8e0d4" stroke-width="1.2"/>
+  <line x1="150" y1="310" x2="1060" y2="310" stroke="#e8e0d4" stroke-width="1.2"/>
+  <line x1="150" y1="215" x2="1060" y2="215" stroke="#e8e0d4" stroke-width="1.2"/>
+  <line x1="150" y1="120" x2="1060" y2="120" stroke="#e8e0d4" stroke-width="1.2"/>
+  <!-- Full sample regression slope 0.952: (150,500)→(1060,138) -->
   <line x1="150" y1="500" x2="1060" y2="138" stroke="#173b57" stroke-width="5" stroke-dasharray="14,6"/>
-  <!-- Clean slope 0.524: y2 = 500 - 0.524*380 = 301 -->
+  <!-- Clean slope 0.524: (150,500)→(1060,301) -->
   <line x1="150" y1="500" x2="1060" y2="301" stroke="#a85d2b" stroke-width="5"/>
-  <!-- Scatter dots: clean/normal cluster -->
-  <circle cx="212" cy="487" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="245" cy="475" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="278" cy="463" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="310" cy="451" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="340" cy="443" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="368" cy="447" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="398" cy="432" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="428" cy="420" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="460" cy="408" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="492" cy="396" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="524" cy="385" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="556" cy="374" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="588" cy="362" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="620" cy="351" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="650" cy="340" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="682" cy="330" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="714" cy="320" r="7" fill="#657079" opacity="0.65"/>
-  <circle cx="744" cy="314" r="7" fill="#657079" opacity="0.65"/>
-  <!-- Hyperinflation outliers -->
-  <circle cx="820" cy="248" r="9" fill="#d24b36" opacity="0.82"/>
-  <circle cx="892" cy="210" r="9" fill="#d24b36" opacity="0.82"/>
-  <circle cx="958" cy="178" r="9" fill="#d24b36" opacity="0.82"/>
-  <circle cx="1020" cy="152" r="9" fill="#d24b36" opacity="0.82"/>
+  <!-- Scatter: realistic noise around 0.524 line -->
+  <circle cx="210" cy="475" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="248" cy="490" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="275" cy="460" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="308" cy="455" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="338" cy="480" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="365" cy="442" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="395" cy="462" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="428" cy="430" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="455" cy="452" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="488" cy="418" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="515" cy="438" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="548" cy="408" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="575" cy="428" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="608" cy="395" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="635" cy="415" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="668" cy="382" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="698" cy="400" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="728" cy="368" r="7" fill="#657079" opacity="0.7"/>
+  <circle cx="756" cy="388" r="7" fill="#657079" opacity="0.7"/>
+  <!-- Hyperinflation outliers: near the 0.952 line -->
+  <circle cx="820" cy="238" r="9" fill="#d24b36" opacity="0.85"/>
+  <circle cx="888" cy="200" r="9" fill="#d24b36" opacity="0.85"/>
+  <circle cx="952" cy="168" r="9" fill="#d24b36" opacity="0.85"/>
+  <circle cx="1022" cy="142" r="9" fill="#d24b36" opacity="0.85"/>
   <!-- Legend -->
-  <line x1="700" y1="148" x2="755" y2="148" stroke="#173b57" stroke-width="4" stroke-dasharray="14,6"/>
-  <text x="763" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#173b57">Full sample: β = 0.952</text>
-  <line x1="700" y1="180" x2="755" y2="180" stroke="#a85d2b" stroke-width="4"/>
-  <text x="763" y="188" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#a85d2b">Ex-hyperinflation: β = 0.524</text>
-  <circle cx="726" cy="210" r="7" fill="#d24b36"/>
-  <text x="738" y="218" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#d24b36">Hyperinflation outliers</text>
+  <line x1="660" y1="148" x2="710" y2="148" stroke="#173b57" stroke-width="4" stroke-dasharray="14,6"/>
+  <text x="718" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#173b57">Full sample: β = 0.952</text>
+  <line x1="660" y1="178" x2="710" y2="178" stroke="#a85d2b" stroke-width="4"/>
+  <text x="718" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#a85d2b">Ex-hyperinflation: β = 0.524</text>
+  <circle cx="683" cy="208" r="7" fill="#d24b36"/>
+  <text x="695" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#d24b36">Hyperinflation outliers</text>
   <text x="92" y="622" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#173b57" font-weight="700">Monetary Panel · 160 Countries</text>
   <text x="92" y="653" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#657079">Money growth vs inflation, long-run cross-section (1991–2024)</text>
 </svg>

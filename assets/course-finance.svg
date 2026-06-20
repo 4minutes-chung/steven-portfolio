@@ -1,35 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Efficient frontier portfolio optimization">
   <rect width="1200" height="675" fill="#f5eadf"/>
   <rect x="80" y="70" width="1040" height="500" rx="26" fill="#fffdf8"/>
-  <!-- Axes -->
-  <line x1="170" y1="480" x2="1050" y2="480" stroke="#d9cdbb" stroke-width="2.5"/>
-  <line x1="170" y1="480" x2="170" y2="120" stroke="#d9cdbb" stroke-width="2.5"/>
-  <text x="1055" y="485" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#aaa">σ (risk)</text>
-  <text x="178" y="116" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#aaa">μ (return)</text>
-  <!-- Efficient frontier curve (upper portion of minimum variance set) -->
-  <path d="M340 420 C360 390 420 340 520 280 C620 220 740 175 900 145" fill="none" stroke="#245f86" stroke-width="7"/>
-  <!-- Minimum variance portfolio dot -->
-  <circle cx="340" cy="420" r="10" fill="#245f86"/>
-  <text x="348" y="412" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#245f86">Min-var</text>
-  <!-- Capital market line (tangency) -->
-  <line x1="170" y1="460" x2="900" y2="145" stroke="#a85d2b" stroke-width="4" stroke-dasharray="10,6"/>
-  <!-- Tangency portfolio dot -->
-  <circle cx="680" cy="202" r="12" fill="#a85d2b"/>
-  <text x="692" y="194" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#a85d2b" font-weight="700">Tangency</text>
-  <!-- Individual assets scatter -->
-  <circle cx="420" cy="350" r="7" fill="#657079" opacity="0.6"/>
-  <circle cx="580" cy="310" r="7" fill="#657079" opacity="0.6"/>
-  <circle cx="700" cy="275" r="7" fill="#657079" opacity="0.6"/>
-  <circle cx="800" cy="240" r="7" fill="#657079" opacity="0.6"/>
-  <circle cx="500" cy="380" r="7" fill="#657079" opacity="0.6"/>
-  <circle cx="620" cy="330" r="7" fill="#657079" opacity="0.6"/>
-  <circle cx="750" cy="295" r="7" fill="#657079" opacity="0.6"/>
-  <circle cx="850" cy="260" r="7" fill="#657079" opacity="0.6"/>
+  <line x1="185" y1="480" x2="1050" y2="480" stroke="#d9cdbb" stroke-width="2.5"/>
+  <line x1="185" y1="480" x2="185" y2="120" stroke="#d9cdbb" stroke-width="2.5"/>
+  <text x="1055" y="485" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#bbb">σ</text>
+  <text x="192" y="116" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#bbb">μ</text>
+  <!-- Individual stock dots (scattered) -->
+  <circle cx="450" cy="365" r="7" fill="#657079" opacity="0.55"/>
+  <circle cx="520" cy="340" r="7" fill="#657079" opacity="0.55"/>
+  <circle cx="590" cy="310" r="7" fill="#657079" opacity="0.55"/>
+  <circle cx="640" cy="295" r="7" fill="#657079" opacity="0.55"/>
+  <circle cx="700" cy="278" r="7" fill="#657079" opacity="0.55"/>
+  <circle cx="770" cy="258" r="7" fill="#657079" opacity="0.55"/>
+  <circle cx="820" cy="248" r="7" fill="#657079" opacity="0.55"/>
+  <circle cx="870" cy="235" r="7" fill="#657079" opacity="0.55"/>
+  <circle cx="500" cy="380" r="7" fill="#657079" opacity="0.55"/>
+  <circle cx="680" cy="300" r="7" fill="#657079" opacity="0.55"/>
+  <circle cx="750" cy="265" r="7" fill="#657079" opacity="0.55"/>
+  <!-- Efficient frontier curve -->
+  <path d="M360 430 C375 400 420 350 500 300 C590 248 700 210 870 168" fill="none" stroke="#245f86" stroke-width="7"/>
+  <!-- Capital market line: passes through (185,470) and tangency at (500,300) extended -->
+  <!-- Slope: (300-470)/(500-185) = -170/315 = -0.54; at x=870: y=470 + (-0.54)*(870-185)=470-370=100 -->
+  <line x1="185" y1="470" x2="870" y2="100" stroke="#a85d2b" stroke-width="4" stroke-dasharray="12,6"/>
+  <!-- Minimum variance portfolio -->
+  <circle cx="360" cy="430" r="10" fill="#245f86"/>
+  <text x="370" y="422" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#245f86">Min-var</text>
+  <!-- Tangency portfolio: where CML touches frontier (at x=500, y=300 both curves pass) -->
+  <circle cx="500" cy="300" r="12" fill="#a85d2b"/>
+  <text x="513" y="292" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#a85d2b" font-weight="700">Tangency</text>
   <!-- Legend -->
-  <line x1="660" y1="440" x2="710" y2="440" stroke="#245f86" stroke-width="5"/>
-  <text x="718" y="448" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#245f86">Efficient frontier</text>
-  <line x1="660" y1="468" x2="710" y2="468" stroke="#a85d2b" stroke-width="4" stroke-dasharray="10,6"/>
-  <text x="718" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#a85d2b">Capital market line</text>
+  <line x1="660" y1="445" x2="710" y2="445" stroke="#245f86" stroke-width="5"/>
+  <text x="718" y="453" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#245f86">Efficient frontier</text>
+  <line x1="660" y1="471" x2="710" y2="471" stroke="#a85d2b" stroke-width="4" stroke-dasharray="12,6"/>
+  <text x="718" y="479" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#a85d2b">Capital market line</text>
   <text x="92" y="622" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#173b57" font-weight="700">Investment Management (ECO1500)</text>
-  <text x="92" y="653" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#657079">DDM/FCF valuation into constrained Sharpe/frontier allocation</text>
+  <text x="92" y="653" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#657079">DDM/FCF/multiples valuation into constrained Sharpe/frontier allocation</text>
 </svg>

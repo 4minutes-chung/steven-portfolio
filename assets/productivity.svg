@@ -1,25 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Canada productivity decomposition">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Canada productivity shift-share decomposition">
   <rect width="1200" height="675" fill="#efe9e0"/>
   <rect x="80" y="70" width="1040" height="500" rx="26" fill="#fffdf8"/>
-  <!-- Zero reference line at x=580 -->
-  <line x1="580" y1="100" x2="580" y2="490" stroke="#d9cdbb" stroke-width="2.5" stroke-dasharray="8,5"/>
-  <text x="578" y="498" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#aaa">0</text>
-  <!-- X axis -->
-  <line x1="150" y1="490" x2="1050" y2="490" stroke="#d9cdbb" stroke-width="2"/>
-  <!-- Labels: negative left, positive right -->
-  <text x="310" y="110" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#aaa">← negative</text>
-  <text x="800" y="110" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#aaa">positive →</text>
-  <!-- Within-sector bar: dominant, extends far left (negative) x=580-390=190 to 580 -->
-  <rect x="192" y="175" width="388" height="90" rx="12" fill="#a85d2b"/>
-  <text x="186" y="229" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#173b57" font-weight="700">Within-sector</text>
-  <text x="200" y="254" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#f5eadf">dominates slowdown</text>
-  <!-- Between-sector bar: small positive, extends right x=580 to 580+105=685 -->
-  <rect x="580" y="315" width="105" height="90" rx="12" fill="#245f86"/>
-  <text x="694" y="369" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#173b57" font-weight="700">Between-sector</text>
-  <text x="694" y="392" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#657079">(sector reallocation)</text>
-  <!-- Net bar: extends left, lighter -->
-  <rect x="296" y="435" width="284" height="40" rx="8" fill="#173b57" opacity="0.22"/>
-  <text x="290" y="462" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#657079">Net total</text>
+  <line x1="150" y1="490" x2="1060" y2="490" stroke="#d9cdbb" stroke-width="2.5"/>
+  <line x1="150" y1="490" x2="150" y2="120" stroke="#d9cdbb" stroke-width="2.5"/>
+  <!-- Gridlines -->
+  <line x1="150" y1="372" x2="1060" y2="372" stroke="#e5ddd4" stroke-width="1.2"/>
+  <line x1="150" y1="254" x2="1060" y2="254" stroke="#e5ddd4" stroke-width="1.2"/>
+  <line x1="150" y1="136" x2="1060" y2="136" stroke="#e5ddd4" stroke-width="1.2"/>
+  <!-- Within-sector bar: tall (dominant) -->
+  <rect x="270" y="165" width="220" height="325" rx="16" fill="#a85d2b"/>
+  <text x="380" y="147" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#a85d2b" font-weight="700">Within-sector</text>
+  <text x="380" y="340" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#fffdf8" opacity="0.9">dominates</text>
+  <!-- Between-sector bar: short -->
+  <rect x="720" y="402" width="220" height="88" rx="16" fill="#245f86"/>
+  <text x="830" y="388" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#245f86" font-weight="700">Between-sector</text>
+  <text x="830" y="450" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#fffdf8" opacity="0.9">reallocation</text>
+  <!-- Annotation -->
+  <text x="530" y="290" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#aaa">≫</text>
   <text x="92" y="622" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#173b57" font-weight="700">Canada Productivity Decomposition</text>
-  <text x="92" y="653" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#657079">Shift-share 1997–2023 · within-sector weakness dominates</text>
+  <text x="92" y="653" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#657079">Shift-share 1997–2023 · within-sector weakness, not reallocation</text>
 </svg>
