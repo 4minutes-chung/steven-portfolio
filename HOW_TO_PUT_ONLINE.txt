@@ -1,0 +1,62 @@
+WHAT THIS IS
+============
+
+This folder is a website.
+It is already viewable on your Mac.
+
+Open it:
+1. Finder
+2. Desktop
+3. steven-portfolio
+4. Double-click index.html
+
+
+GITHUB INFO USED
+================
+
+Name: Steven Chung
+GitHub username: 4minutes-chung
+GitHub profile: https://github.com/4minutes-chung
+Email used on site: 240seconds.lol@gmail.com
+
+GitHub public API showed 22 public repos.
+GitHub did not show a public email, so the site uses the email you gave.
+
+
+PUT ONLINE LATER
+================
+
+When ready, create a GitHub repo named:
+
+steven-portfolio
+
+Then run these commands in Terminal:
+
+cd ~/Desktop/steven-portfolio
+git init
+git add .
+git commit -m "Add portfolio website"
+git branch -M main
+git remote add origin https://github.com/4minutes-chung/steven-portfolio.git
+git push -u origin main
+
+Then in GitHub:
+1. Open the steven-portfolio repo
+2. Settings
+3. Pages
+4. Source: deploy from branch
+5. Branch: main
+6. Folder: root
+7. Save
+
+The public link will be:
+
+https://4minutes-chung.github.io/steven-portfolio/
+
+
+DO BEFORE SENDING TO EMPLOYERS
+==============================
+
+1. Add a resume.pdf file to this folder if you want a resume link.
+2. Replace the placeholder SVG images with real charts later if you want.
+3. Keep all numbers tied to the as-of dates in the project pages.

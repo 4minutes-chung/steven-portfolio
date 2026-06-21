@@ -1,0 +1,19 @@
+ON YOUR MAC NOW
+---------------
+Desktop/steven-portfolio/index.html  (double-click)
+
+AFTER UPLOAD (public)
+---------------------
+https://4minutes-chung.github.io/steven-portfolio/
+
+HOW TO UPLOAD
+-------------
+Read UPLOAD_STEPS.txt in this folder
+
+GITHUB
+------
+https://github.com/4minutes-chung
+
+EMAIL
+-----
+240seconds.lol@gmail.com

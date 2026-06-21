@@ -1,0 +1,66 @@
+HOW TO UPLOAD THE WEBSITE (get a real link)
+============================================
+
+Your public link AFTER upload:
+https://4minutes-chung.github.io/steven-portfolio/
+
+That link is 404 until you finish below.
+
+
+METHOD A — EASIEST (website in browser, no Terminal)
+----------------------------------------------------
+
+1. Log in to https://github.com as 4minutes-chung
+
+2. Click the + button (top right) → New repository
+
+3. Repository name: steven-portfolio
+   Public: yes
+   Do NOT add README, .gitignore, or license (empty repo)
+   Click Create repository
+
+4. On the new repo page, find "uploading an existing file" or
+   "Add file" → "Upload files"
+
+5. Drag EVERYTHING from your Mac folder:
+   Desktop → steven-portfolio
+   (index.html, styles.css, projects folder, assets folder, all files)
+
+6. Click Commit changes
+
+7. Turn on GitHub Pages:
+   - Repo → Settings → Pages (left menu)
+   - Source: Deploy from a branch
+   - Branch: main
+   - Folder: / (root)
+   - Save
+
+8. Wait 2–5 minutes. Open:
+   https://4minutes-chung.github.io/steven-portfolio/
+
+
+METHOD B — TERMINAL (one paste block)
+-------------------------------------
+
+Open Terminal on Mac. Paste this whole block, press Enter:
+
+cd ~/Desktop/steven-portfolio
+git init
+git add .
+git commit -m "Portfolio website"
+git branch -M main
+git remote add origin https://github.com/4minutes-chung/steven-portfolio.git
+git push -u origin main
+
+If it asks for login: use GitHub login in browser or a Personal Access Token.
+
+You must create the empty repo "steven-portfolio" on GitHub first (step 1–3 in Method A).
+
+Then do Pages (step 7 in Method A).
+
+
+IF PUSH FAILS
+-------------
+- Repo must exist on GitHub first (empty, name steven-portfolio)
+- You must be logged in as 4minutes-chung
+- Try Method A (drag and drop) instead

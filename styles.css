@@ -465,10 +465,19 @@ code {
 
 @media (max-width: 980px) {
   .hero-grid,
-  .project-grid,
   .proof-grid,
   .case-grid,
   .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .project-grid {
     grid-template-columns: 1fr;
   }
 }

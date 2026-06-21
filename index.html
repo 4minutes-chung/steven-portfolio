@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Steven Chung | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -45,7 +47,6 @@
         <article class="project-card">
           <img src="assets/monetary-panel.svg" alt="Monetary panel">
           <div class="project-body">
-            <span class="badge">Flagship</span>
             <h3>Monetary Panel</h3>
             <p>160-country money–inflation panel, 1991–2024. Long-run slope 0.952 (full), 0.524 ex-hyperinflation; short-run within-country link much weaker in modern regimes.</p>
             <div class="link-row"><a href="projects/monetary-panel.html">Details</a></div>
@@ -54,6 +55,7 @@
         <article class="project-card">
           <img src="assets/bread-cartel.svg" alt="Bread cartel">
           <div class="project-body">
+            <span class="badge">Flagship</span>
             <h3>IO Bread Cartel</h3>
             <p>DiD screen for Canada's bread cartel in public CPI. +7.3% signal vs dairy control; WCB p=0.006, block permutation p≈0.001.</p>
             <div class="link-row"><a href="projects/bread-cartel.html">Details</a></div>
@@ -80,31 +82,7 @@
           <div class="project-body">
             <h3>Canada-US Trade &amp; AI Competitiveness</h3>
             <p>Policy paper on trade integration and AI competitiveness gaps. FRED bilateral trade (1985–2026), USITC data, HAI AI Index, OECD productivity nowcasts.</p>
-            <div class="link-row"><a href="projects/all-courses.html">Details</a></div>
-          </div>
-        </article>
-        <article class="project-card">
-          <img src="assets/rmbs.svg" alt="RMBS">
-          <div class="project-body">
-            <h3>RMBS Modelling</h3>
-            <p>RMBS waterfall and delinquency triggers — Excel/Python dual engine with reconciliation scorecards.</p>
-            <div class="link-row"><a href="projects/rmbs.html">Details</a></div>
-          </div>
-        </article>
-        <article class="project-card">
-          <img src="assets/gold-evt.svg" alt="Gold historical VaR">
-          <div class="project-body">
-            <h3>Gold Price VaR</h3>
-            <p>Historical 99% VaR −2.62%; 95% CVaR −2.27%.</p>
-            <div class="link-row"><a href="projects/gold-var-v1.html">Details</a></div>
-          </div>
-        </article>
-        <article class="project-card">
-          <img src="assets/housing-ames.svg" alt="Housing Ames">
-          <div class="project-body">
-            <h3>Housing Prices — Ames</h3>
-            <p>XGBoost best CV log-RMSE 0.1175 vs OLS, Ridge, Lasso, RF baselines.</p>
-            <div class="link-row"><a href="projects/housing-ames.html">Details</a></div>
+            <div class="link-row"><a href="projects/canada-us-trade.html">Details</a></div>
           </div>
         </article>
       </div>
@@ -121,7 +99,7 @@
           <img src="assets/macro-risk.svg" alt="Macro risk">
           <div class="project-body">
             <h3>Macro Risk Program</h3>
-            <p>Quarterly US macro scenario engine for mortgage credit risk — 6 variables, 4 scenarios, formal validation gates. Group project with Thai Duong.</p>
+            <p>Minnesota BVAR scenario engine for US mortgage credit risk — 6 macro variables, 4 scenarios, CRPS gain 15.1% vs random walk. Steven's engine; Thai Duong contributed PD model.</p>
             <div class="link-row"><a href="projects/macro-risk.html">Details</a></div>
           </div>
         </article>
@@ -150,7 +128,7 @@
           </div>
         </article>
         <article class="project-card">
-          <img src="assets/macro-risk.svg" alt="Macro variable selection">
+          <img src="assets/macro-variable-selection.svg" alt="Macro variable selection">
           <div class="project-body">
             <h3>Macro Variable Selection</h3>
             <p>Stationarity and collinearity screening for macro PD drivers — dual ADF/KPSS, Zivot-Andrews, VIF filters.</p>
@@ -158,7 +136,7 @@
           </div>
         </article>
         <article class="project-card">
-          <img src="assets/canada-forecast.svg" alt="USD/CAD">
+          <img src="assets/usdcad-forecast.svg" alt="USD/CAD macro forecast">
           <div class="project-body">
             <h3>USD/CAD Macro Forecast</h3>
             <p>Stage-gated study of oil, rate spreads, and risk sentiment vs USD/CAD. Honest null: random walk beats XGBoost OOS.</p>
@@ -218,6 +196,9 @@
           <li>ECO313 — Landfill disposal fee policy essay</li>
           <li>ECO451 — Human capital development accounting (presentation)</li>
           <li>ECO419 — Kehoe &amp; Ruhl (2008) presentation</li>
+          <li>Gold Price VaR — historical 99% VaR −2.62%, 95% CVaR −2.27%</li>
+          <li>RMBS Waterfall — Excel/Python dual engine, delinquency triggers</li>
+          <li>Housing Prices (Ames) — XGBoost log-RMSE 0.1175 vs OLS/Ridge/Lasso/RF baselines</li>
         </ul>
         <p><a href="projects/all-courses.html">Full list →</a></p>
       </div>

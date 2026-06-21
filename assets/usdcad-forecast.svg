@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="USD/CAD macro forecast">
+  <rect width="1200" height="675" fill="#f0ecf5"/>
+  <rect x="80" y="70" width="1040" height="500" rx="26" fill="#fffdf8"/>
+  <!-- Chart area axes -->
+  <line x1="180" y1="490" x2="1060" y2="490" stroke="#d9cdbb" stroke-width="2.5"/>
+  <line x1="180" y1="490" x2="180" y2="140" stroke="#d9cdbb" stroke-width="2.5"/>
+  <!-- Gridlines -->
+  <line x1="180" y1="390" x2="1060" y2="390" stroke="#e5ddd4" stroke-width="1.2"/>
+  <line x1="180" y1="290" x2="1060" y2="290" stroke="#e5ddd4" stroke-width="1.2"/>
+  <line x1="180" y1="190" x2="1060" y2="190" stroke="#e5ddd4" stroke-width="1.2"/>
+  <!-- Actual USD/CAD line (navy, more variance) -->
+  <polyline
+    points="180,320 255,290 330,340 405,270 480,310 555,250 630,300 705,230 780,280 855,340 930,260 1005,310 1060,350"
+    fill="none" stroke="#173b57" stroke-width="4" stroke-linejoin="round"/>
+  <!-- XGBoost forecast line (dashed orange, flatter) -->
+  <polyline
+    points="180,315 255,310 330,320 405,308 480,315 555,305 630,312 705,308 780,315 855,318 930,310 1005,315 1060,318"
+    fill="none" stroke="#c97a2a" stroke-width="3.5" stroke-dasharray="14,8" stroke-linejoin="round"/>
+  <!-- Legend -->
+  <line x1="200" y1="155" x2="250" y2="155" stroke="#173b57" stroke-width="4"/>
+  <text x="260" y="161" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#173b57" font-weight="600">Actual USD/CAD</text>
+  <line x1="440" y1="155" x2="490" y2="155" stroke="#c97a2a" stroke-width="3.5" stroke-dasharray="12,7"/>
+  <text x="500" y="161" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#c97a2a" font-weight="600">XGBoost forecast</text>
+  <!-- Annotation -->
+  <rect x="660" y="200" width="330" height="58" rx="12" fill="#f0ecf5" opacity="0.92"/>
+  <text x="825" y="232" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#a85d2b" font-weight="700">OOS R² ≈ 0 — Random walk wins</text>
+  <text x="92" y="622" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#173b57" font-weight="700">USD/CAD Macro Forecast</text>
+  <text x="92" y="653" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#657079">Honest null: random walk beats XGBoost OOS</text>
+</svg>
