@@ -45,10 +45,10 @@
         <section class="panel">
           <h3>What I built</h3>
           <ul>
-            <li>Full VAR/BVAR/VECM workflow and acquisition scripts.</li>
-            <li>Baseline macro panel with US FFR, China GDP, HK exports, GDP growth, CPI, unemployment, and HIBOR.</li>
-            <li>Notebook-centric BVAR build with refreshed handoff and paper-writing structure.</li>
-            <li>Delta fix across Minnesota BVAR calls; OOS RMSE wins now 18/18 after correction.</li>
+            <li>Full VAR/BVAR/VECM workflow on 113 quarters (1998Q1–2026Q1).</li>
+            <li>7-variable baseline: US FFR, China GDP growth, HK GDP growth, CPI, unemployment, HIBOR, exports.</li>
+            <li>LP-IRF estimation across 6 HK macro channels for each external shock.</li>
+            <li>Minnesota BVAR with Gibbs sampler; OOS forecast evaluation against VARX(1) benchmark.</li>
           </ul>
         </section>
         <section class="panel">
@@ -63,10 +63,10 @@
         <section class=”panel”>
           <h3>Key results</h3>
           <ul>
-            <li><strong>Panel:</strong> 113 quarters, 1998Q1 to 2026Q1.</li>
-            <li><strong>Model family:</strong> VAR, BVAR, VECM workflow.</li>
-            <li><strong>OOS competition:</strong> BVAR wins RMSE 18/18 versus VARX(1).</li>
-            <li><strong>Phase 10B LP-IRF:</strong> Three transmission channels strong; exports→GDP borderline.</li>
+            <li><strong>LP-IRF:</strong> 3 of 6 HK macro channels show significant responses to external shocks.</li>
+            <li><strong>Exports→GDP:</strong> borderline — sensitive to lag and identification choice.</li>
+            <li><strong>Currency board constraint:</strong> HIBOR tracks US FFR mechanically; domestic monetary offset is absent.</li>
+            <li><strong>Panel:</strong> 113 quarters, 1998Q1–2026Q1.</li>
           </ul>
         </section>
       </aside>
